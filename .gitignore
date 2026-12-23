@@ -1,0 +1,10 @@
+﻿# Assembly build files
+*.o
+*.obj
+*.exe
+*.out
+*.lst
+
+# SASM / OS junk files
+.DS_Store
+Thumbs.db
